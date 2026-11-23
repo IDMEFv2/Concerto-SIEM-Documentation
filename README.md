@@ -1,134 +1,75 @@
-![A logo with a globe and a keyhole
-
-Description automatically generated](images/image1.png)f
-
-| Concerto GUI User Guide |            |
-| ----------------------- | ---------- |
-| Beneficary              | IMT        |
-| Dissemination Level:    | PUBLIC     |
-| Date:                   | 15/08/2026 |
-|                         |            |
-|                         |            |
-|                         |            |
-|                         |            |
+# Concerto SIEM User Guide
 
 Table of Contents
 
-[1 Introduction 5](#1-introduction)
+[1 Introduction ](#1-introduction)
 
-[1.1 Overview 5](#11-overview)
+[1.1 Overview ](#11-overview)
 
-[1.2 History 5](#12-history)
+[1.2 History ](#12-history)
 
-[1.3 Source code 5](#15-source-code)
+[1.3 Source code ](#15-source-code)
 
-[1.4 Installation 5](#16-installation)
+[1.4 Installation ](#16-installation)
 
-[2 Concerto GUI 6](#2-concerto-siem-gui)
+[2 Concerto GUI ](#2-concerto-siem-gui)
 
-[2.1 Introduction 6](#21-introduction)
+[2.1 Introduction ](#21-introduction)
 
-[2.2 Important notice 6](#22-important-notice)
+[2.2 Important notice ](#22-important-notice)
 
-[2.3 Authentication 6](#23-authentication)
+[2.3 Authentication ](#23-authentication)
 
-[2.4 Overview 7](#24-overview-alerts-and-log-dashboards)
+[2.4 Overview ](#24-overview-alerts-and-log-dashboards)
 
-[2.4.1 Navigation menus 8](#241-navigation-menus)
+[2.4.1 Navigation menus ](#241-navigation-menus)
 
-[2.4.2 Risk overview 9](#242-risk-overview)
+[2.4.2 Risk overview ](#242-risk-overview)
 
-[2.4.3 Tabs 9](#243-tabs)
+[2.4.3 Tabs ](#243-tabs)
 
-[2.4.4 Control menu 9](#244-control-menu)
+[2.4.4 Control menu ](#244-control-menu)
 
-[2.4.5 Search bar 10](#245-search-bar)
+[2.4.5 Search bar 1](#245-search-bar)
 
-[2.4.6 OneClick Menu 11](#246-oneclick-menu)
+[2.4.6 OneClick Menu ](#246-oneclick-menu)
 
-[2.4.7 Timeline 11](#247-timeline)
+[2.4.7 Timeline ](#247-timeline)
 
-[2.4.8 Data dashboard 12](#248-data-dashboard)
+[2.4.8 Data dashboard ](#248-data-dashboard)
 
-[2.4.9 Table configuration menu 13](#249-table-configuration-menu)
+[2.4.9 Table configuration menu ](#249-table-configuration-menu)
 
-[2.4.10 Action menu 14](#2410-action-menu)
+[2.4.10 Action menu ](#2410-action-menu)
 
-[2.5 Alert 14](#25-agregated-alerts-and-logs-)
+[2.5 Alert ](#25-agregated-alerts-and-logs-)
 
-[2.5.1 Alerts 14](#_Toc238146754)
+[2.5.1 Alerts ](#_Toc238146754)
 
-[2.6 Analyse 15](#26-analyse)
+[2.6 Analyse ](#26-analyse)
 
-[2.7 Archive 15](#27-archive)
+[2.7 Archive ](#27-archive)
 
-[2.8 Admin 15](#28-admin)
+[2.8 Admin ](#28-admin)
 
-[2.8.1 Access control 15](#281-access-control)
+[2.8.1 Access control ](#281-access-control)
 
-[2.8.2 Configuration 19](#282-configuration)
+[2.8.2 Configuration ](#282-configuration)
 
-[2.8.3 Preferences 19](#283-preferences)
+[2.8.3 Preferences ](#283-preferences)
 
-[3 Configuration files 20](#3-configuration-files)
+[3 Configuration files ](#3-configuration-files)
 
-[3.1 Auth.conf 20](#31-authconf)
+[3.1 Auth.conf ](#31-authconf)
 
-[3.2 prewikka.conf 21](#32-prewikkaconf)
+[3.2 prewikka.conf ](#32-prewikkaconf)
 
-[3.3 menu.yml 25](#33-menuyml)
+[3.3 menu.yml ](#33-menuyml)
 
-[3.4 idmefv2.conf 26](#34-idmefv2conf)
+[3.4 idmefv2.conf ](#34-idmefv2conf)
 
-[3.5 logs.conf 28](#35-logsconf)
+[3.5 logs.conf ](#35-logsconf)
 
-List of Figures
-
-Figure 1 : Authentication screen 6
-
-Figure 2 : Alert Dashboard 7
-
-Figure 3 : Alert Dashboard Annoted 8
-
-Figure 4 : Risk Overview 9
-
-Figure 5 : Search bar 10
-
-Figure 6 : OneClick Menu 11
-
-Figure 7 : Timeline 11
-
-Figure 8 : Alert details 12
-
-Figure 9 : IDMEFv2 details 12
-
-Figure 10 : Columns sorting 13
-
-Figure 11 : Columns configuration 13
-
-Figure 12 : Action menu 14
-
-Figure 13 : Users tab 15
-
-Figure 14 : Account information 16
-
-Figure 15 : Groups tab 17
-
-Figure 16 : Group information 17
-
-Figure 17 : Filters tab 18
-
-Figure 18 : New filter 19
-
-Figure 19 : My account preferences 20
-
-List of Tables
-
-Table 1: Navigation menu 8
-
-Table 2: Control menu 9
-
-Table 3: Account information 16
 
 # 1 Introduction
 
